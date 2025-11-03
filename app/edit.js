@@ -1,8 +1,8 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect, useState } from "react";
 import { Alert } from "react-native";
+import ProductForm from "../components/ProductForm";
 import { ProductsAPI } from "../src/api/fakestore";
-import ProductForm from "../src/components/ProductForm";
 
 export default function EditProductScreen() {
   const { id } = useLocalSearchParams();

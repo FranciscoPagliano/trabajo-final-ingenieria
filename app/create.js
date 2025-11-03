@@ -1,7 +1,7 @@
 import { useRouter } from "expo-router";
 import { Alert } from "react-native";
+import ProductForm from "../components/ProductForm";
 import { ProductsAPI } from "../src/api/fakestore";
-import ProductForm from "../src/components/ProductForm";
 
 export default function CreateProductScreen() {
   const router = useRouter();

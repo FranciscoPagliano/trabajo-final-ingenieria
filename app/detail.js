@@ -1,8 +1,8 @@
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect, useState } from "react";
 import { Button, Image, ScrollView, Text, View } from "react-native";
+import Loading from "../components/Loading";
 import { ProductsAPI } from "../src/api/fakestore";
-import Loading from "../src/components/Loading";
 
 export default function ProductDetailScreen() {
   const { id } = useLocalSearchParams();

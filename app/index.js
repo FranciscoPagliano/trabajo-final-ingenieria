@@ -1,10 +1,11 @@
 import { useRouter } from "expo-router";
 import { useEffect, useState } from "react";
 import { Button, FlatList, RefreshControl, View } from "react-native";
+import ErrorState from "../components/ErrorState";
+import Loading from "../components/Loading";
+import ProductCard from "../components/ProductCard";
 import { ProductsAPI } from "../src/api/fakestore";
-import ErrorState from "../src/components/ErrorState";
-import Loading from "../src/components/Loading";
-import ProductCard from "../src/components/ProductCard";
+
 
 export default function ProductListScreen() {
   const router = useRouter();
